@@ -6,6 +6,11 @@ terraform {
       version = "6.40.0"
     }
   }
+  backend "s3" {
+    bucket = "dipanshu-7ea935fdf4424ea3"
+    key = "jenkins/terraform.tfstate"
+    region = "ap-south-1"
+  }
 }
 provider "aws" {
   region = var.AWS-Region
